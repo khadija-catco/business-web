@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nailed by Dee</title>
+<meta name="description" content="Nailed by Dee — links and policies">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/avatar.jpg">
+<style>
+:root{--rose:#ff77aa;--rose-2:#ff9bc4;--pink:#ffe9f3;--text:#3b2a2f}
+*{box-sizing:border-box}
+body{margin:0;font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Arial,Helvetica,sans-serif;color:var(--text);background:url('assets/bg.jpg') center/cover fixed,var(--pink);min-height:100svh;display:flex;align-items:center;justify-content:center}
+.container{width:min(760px,92%);background:rgba(255,255,255,.78);backdrop-filter:blur(10px);border:1px solid #ffd3e7;border-radius:22px;padding:22px;box-shadow:0 30px 80px rgba(255,105,180,.25)}
+.header{display:flex;gap:16px;align-items:center;padding:6px 8px 14px}
+.header img{width:84px;height:84px;border-radius:50%;border:3px solid white;box-shadow:0 6px 20px rgba(0,0,0,.08);object-fit:cover}
+.title h1{margin:0;font-size:1.8rem}
+.title .handle{opacity:.8}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:#ffe6f1;color:#b03068;font-weight:600;font-size:.9rem;margin-top:6px}
+.note{font-size:.95rem;background:#fff5fa;border:1px dashed #ffb8d3;padding:12px;border-radius:12px;margin:4px 0 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;padding:14px 16px;border-radius:14px;font-weight:700;border:2px solid var(--rose);color:white;background:linear-gradient(180deg,var(--rose-2),var(--rose));box-shadow:0 12px 30px rgba(255,105,180,.35);transition:.2s transform}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:white;color:var(--rose)}
+.links{display:grid;gap:10px;margin-top:8px}
+.footer{margin-top:14px;text-align:center;opacity:.7;font-size:.9rem}
+ul{margin:0;padding-left:1.1rem}
+li{margin:.45rem 0}
+.back{display:inline-block;margin-bottom:10px}
+</style>
+</head>
+
+<body>
+  <main class="container">
+    <a class="back btn alt" href="index.html">← Back to Links</a>
+    <div class="header">
+      <img src="assets/avatar.jpg" alt="Nailed by Dee avatar">
+      <div class="title">
+        <h1>Studio Policies</h1>
+        <div class="handle">@nailed_by_de3 • Maryland (MD)</div>
+        <div class="badge">Beginner-friendly & kind 💖</div>
+      </div>
+    </div>
+
+    <div class="note">I’m growing this small business with lots of love! These gentle policies help me respect your time and mine. Thank you for understanding 💕</div>
+
+    <section>
+      <ul>
+        <li><strong>Booking:</strong> Appointments are made via Instagram DMs (<em>@nailed_by_de3</em>).</li>
+        <li><strong>Inspo Pics:</strong> Please <em>send your inspiration photo in my DMs when booking</em> so I can give the best result and timing estimate.</li>
+        <li><strong>Deposit:</strong> A small non‑refundable deposit (e.g., $10) may be required to secure your spot. It goes toward your total.</li>
+        <li><strong>Reschedule/Cancellation:</strong> Please let me know at least 24 hours in advance to avoid losing your deposit.</li>
+        <li><strong>Grace Period:</strong> 10‑minute grace period for late arrivals. After that, your appointment may be shortened or canceled.</li>
+        <li><strong>Prep:</strong> Arrive with clean, polish‑free nails unless you booked a soak‑off.</li>
+        <li><strong>Payment:</strong> Remaining balance due at the appointment (CashApp/Zelle/cash).</li>
+        <li><strong>Kindness:</strong> I’m still learning and improving every day—thank you for your patience and support! ✨</li>
+      </ul>
+    </section>
+
+    <div class="footer">© <span id="year"></span> Nailed by Dee</div>
+  </main>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
